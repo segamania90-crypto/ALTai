@@ -1,0 +1,5 @@
+streamlit==1.64.0
+obd==0.7.3
+pyserial==3.5
+requests==2.34.2
+fpdf2==2.8.9
